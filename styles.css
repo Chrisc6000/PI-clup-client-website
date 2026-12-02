@@ -115,6 +115,21 @@ body {
   box-shadow: 0 6px 18px rgb(32 35 63 / 5%);
 }
 
+.club-image {
+  margin: 0 0 28px;
+  overflow: hidden;
+  border: 6px solid var(--white);
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgb(32 35 63 / 10%);
+}
+
+.club-image img {
+  display: block;
+  width: 100%;
+  max-height: 480px;
+  object-fit: cover;
+}
+
 .info:nth-of-type(even) {
   border-left-color: var(--gold);
 }
@@ -128,6 +143,57 @@ body {
 
 .info p {
   margin: 6px 0;
+  color: var(--muted);
+}
+
+.team-button {
+  margin-top: 10px;
+  border: 2px solid var(--plum);
+  background: var(--white);
+  color: var(--plum);
+  font-weight: 700;
+}
+
+.team-button:hover,
+.team-button:focus {
+  border-color: var(--plum);
+  background: var(--plum);
+  color: var(--white);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 28px 0;
+}
+
+.team-card {
+  padding: 24px;
+  border: 1px solid #eeebf4;
+  border-radius: 14px;
+  background: var(--white);
+  box-shadow: 0 6px 18px rgb(32 35 63 / 5%);
+}
+
+.team-card h2 {
+  margin-bottom: 6px;
+  color: var(--plum);
+  font-size: 22px;
+}
+
+.team-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.member-list {
+  grid-column: 1 / -1;
+}
+
+.member-list ul {
+  margin-bottom: 0;
+  padding-left: 20px;
   color: var(--muted);
 }
 
@@ -153,5 +219,9 @@ body {
 
   .info {
     padding: 20px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
   }
 }
